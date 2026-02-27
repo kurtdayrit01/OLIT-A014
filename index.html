@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kurt Dayrit | Personal Website</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-gray-950 text-white min-h-screen px-6">
+
+  <main class="max-w-4xl mx-auto text-center py-32">
+
+    <!-- NAME -->
+    <h1 class="masked-text mb-10 reveal">
+      KURT DAYRIT
+    </h1>
+
+    <!-- INTRODUCTION -->
+    <section class="text-gray-300 space-y-6 mb-24 reveal">
+
+      <p>
+        My name is <span class="text-white font-semibold">Kurt Dayrit</span>, I am
+        <span class="text-white font-semibold">21 years old</span> and I live in
+        <span class="text-white font-semibold">Antipolo City</span>. I am currently a
+        <span class="text-white font-semibold">first-year college student at ICCT</span>.
+      </p>
+
+      <p>
+        My hobbies include cooking, playing games, boxing, and working on my motorcycle,
+        even though it often has problems. I also enjoy racing outside with my motorcycle
+        and competing with my friends, which helps me stay active and motivated.
+      </p>
+
+      <p>
+        My personality shows that I am friendly and helpful, and I always try my best
+        to help others whenever I can. However, I admit that I sometimes have a bad temper
+        that I am still learning to control.
+        </p>
+        
+        <p>
+          my dream course bachelor of science computer engineering,I chose Bachelor of Science in Computer Engineering because I’m interested in how computers and technology work, and I want a course that combines hardware, software. 
+
+        </p>
+
+      <p>
+        In terms of work experience, I have been working at
+        <span class="text-white font-semibold">Sir Loin Restaurant since 2023</span>.
+        I also worked at <span class="text-white font-semibold">Jollibee for 8 months</span>,
+        where I gained experience in customer service and teamwork. Due to a toxic work
+        environment, I decided to resign after receiving my 13th month pay.
+      </p>
+
+      <p>
+         am the eldest son in our family and I have four siblings three girls and one boy.
+        My mother runs a small food business selling cooked food, while my father works as
+        an engineer in Dubai. Their hard work inspires me to pursue my goals and work hard
+        for aI better future.
+      </p>
+       
+      <p>
+       <span class="text-white font-semibold"> My motto in life if you dont fail you're not even trying</span>
+
+      </p>
+
+    </section>
+
+
+    !<!-- MAP -->
+<section class="reveal">
+  <div class="w-full h-80 rounded-xl overflow-hidden border border-gray-700">
+    <iframe
+      title="Santa Elena Village Exact Location"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=121.1915%2C14.5795%2C121.1965%2C14.5815&layer=mapnik&marker=14.58042%2C121.19399"
+      class="w-full h-full"
+      style="border:0;">
+    </iframe>
+  </div>
+
+  <p class="text-sm text-gray-400 mt-3">
+    Exact location: Santa Elena Village, Antipolo City
+  </p>
+</section>
+
+  <p class="text-sm text-gray-400 mt-3">
+    Santa Elena Village, Antipolo City
+  </p>
+</section>
+
+  </main>
+
+  <!-- SCROLL SCRIPT -->
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+
+    function revealOnScroll() {
+      reveals.forEach((el) => {
+        const windowHeight = window.innerHeight;
+        const elementTop = el.getBoundingClientRect().top;
+        const revealPoint = 100;
+
+        if (elementTop < windowHeight - revealPoint) {
+          el.classList.add("active");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+
+</body>
+</html>
+<!-- Font Awesome Icons -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<!-- HOBBIES -->
+<section class="mb-32 reveal">
+  <h2 class="text-3xl font-bold mb-10">My Hobbies</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+    <div class="tool-card">
+      <i class="fa-solid fa-utensils text-3xl mb-3"></i>
+      <p>Cooking</p>
+    </div>
+
+    <div class="tool-card">
+      <i class="fa-solid fa-gamepad text-3xl mb-3"></i>
+      <p>Gaming</p>
+    </div>
+
+    <div class="tool-card">
+      <i class="fa-solid fa-hand-back-fist text-3xl mb-3"></i>
+      <p>Boxing</p>
+    </div>
+
+    <div class="tool-card">
+      <i class="fa-solid fa-motorcycle text-3xl mb-3"></i>
+      <p>Motorcycle Setup</p>
+    </div>
+
+    <div class="tool-card">
+      <i class="fa-solid fa-flag-checkered text-3xl mb-3"></i>
+      <p>Racing</p>
+    </div>
+
+    <div class="tool-card">
+      <i class="fa-solid fa-users text-3xl mb-3"></i>
+      <p>Competing w/ Friends</p>
+    </div>
+ <!-- NAME -->
+<h1 class="masked-text mb-10 reveal page-load page-load-delay-1">
